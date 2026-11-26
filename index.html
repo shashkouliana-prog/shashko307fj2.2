@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todo jQuery</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+  <h1>Item list</h1>
+  <div class="counter">Tracked items: <label id="tracked">0</label></div>
+  <div class="input-group">
+    <input id="item-input" type="text" placeholder="Add new item">
+    <button onclick="addItem()">Add Item</button>
+  </div>
+  <div class="actions">
+    <button id="load-btn">Load from API</button>
+    <button id="toggle-btn">Hide/Show list</button>
+  </div>
+  <p id="status" class="error"></p>
+  <ul id="todo-list"></ul>
+</div>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
